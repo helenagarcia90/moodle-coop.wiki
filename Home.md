@@ -1,8 +1,8 @@
-# Description
+# Project description
 
 This Moodle platform was originally modified for a collaboration with l'École Superieure d'Informatique de Bobo-Dioulasso (Burkina Faso). 
 
-The main features are the following:
+The main changes/features are the following:
 
 * UI simplification, by creating a personalized theme which priorizes cleanliness and easy site navigation. 
 * UX improvement, by reducing more used functionallity steps and adding buttons and other easy ways to move through the site.
@@ -12,7 +12,7 @@ A template course is like a subject structure, only with the skeleton, descripti
 
 # Configuration
 
-(Should create config.php in the root directory with the content below (and adding properly user, password, etc)
+You should create config.php in the root directory with the content below (and adding properly user, password, etc.)
 
 ```
 <?php  // Moodle configuration file
