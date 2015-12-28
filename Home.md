@@ -30,8 +30,8 @@ $CFG->dboptions = array (
   'dbpersist' => 0,
   'dbsocket' => 0,
 );
-$CFG->wwwroot   = 'http://localhost/moodle';
-$CFG->dataroot  = 'C:\\xampp\\moodledata';
+$CFG->wwwroot   = 'http://localhost/moodle-coop'; //assuming dbhost is localhost
+$CFG->dataroot  = '/var/www/moodledata'; // is an example
 $CFG->admin     = 'admin';
 $CFG->directorypermissions = 0777;
 require_once(dirname(__FILE__) . '/lib/setup.php');
