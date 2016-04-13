@@ -1,8 +1,12 @@
 # Project description
 
-This is a Moodle 2.X platform modification originally created for a collaboration with l'École Superieure d'Informatique de Bobo-Dioulasso (Burkina Faso) (see: https://github.com/helenagarcia90/moodle-esi)
+This is a Moodle 2.X platform modification originally created for a collaboration with l'École Superieure d'Informatique de Bobo-Dioulasso.
 
-Now it has been generalized to be used for every organization that wants to.
+Then it has been generalized to be used for every organization that wants to.
+
+It has been modified, adapted and integrated in these cooperation projects:
+* Cooperation project between Universitat Politècnica de Catalunya (UPC) and École Superieure d'Informatique de Bobo-Dioulasso (ESI, Burkina Faso) --> see: https://github.com/helenagarcia90/moodle-esi)
+* Cooperation project between Ocularis Associació (www.ocularis.ong) and Université Cheikh Anta Diop de Dakar (UCAD, à l'Hôpital Abass N'Dao) --> see: https://github.com/helenagarcia90/moodle-29)
 
 The main changes/features are the following:
 
@@ -55,10 +59,10 @@ http://localhost/moodle-coop/course/management.php
 7 - On the DB, in the table moodle_course_category, find the row with this new category and change the ID to -1
 
 8 - Activate the theme from your organization
-http://localhost/moodle-coop/theme/index.php
-And make the necessary code changes in moodle/themename/style/core.css and moodle/themename/layout/, f.ex, changing the paths to the logos
+http://localhost/moodle-coop/[theme]/index.php
+And make the necessary code changes in moodle/[themename]/style/core.css and moodle/[themename]/layout/, f.ex, changing the paths to the logos
 
-9 - Add the menu shortcuts:
+9 - Add the menu shortcuts: (only for 2.5 version)
 http://localhost/moodle-coop/admin/settings.php?section=themesettings
 Edit "Custom menu items", f.ex:
 ```
