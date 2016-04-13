@@ -1,14 +1,12 @@
 # Project description
 
-This is a Moodle 2.X platform modification originally created for a collaboration with l'École Superieure d'Informatique de Bobo-Dioulasso.
+This is a Moodle 2.X platform modification originally created for a collaboration with l'École Superieure d'Informatique de Bobo-Dioulasso and then it has been generalized to be used for every organization that wants to.
 
-Then it has been generalized to be used for every organization that wants to.
-
-It has been modified, adapted and integrated in these cooperation projects:
+It has been modified, adapted and integrated in these **cooperation projects**:
 * Cooperation project between Universitat Politècnica de Catalunya (UPC) and École Superieure d'Informatique de Bobo-Dioulasso (ESI, Burkina Faso) --> see: https://github.com/helenagarcia90/moodle-esi)
 * Cooperation project between Ocularis Associació (www.ocularis.ong) and Université Cheikh Anta Diop de Dakar (UCAD, à l'Hôpital Abass N'Dao) --> see: https://github.com/helenagarcia90/moodle-29)
 
-The main changes/features are the following:
+The **main changes/features** are the following:
 
 * UI simplification, by creating a personalized theme which priorizes cleanliness and easy site navigation. 
 * UX improvement, by reducing more used functionallity steps and adding buttons and other easy ways to move through the site.
